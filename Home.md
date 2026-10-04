@@ -8,7 +8,7 @@ The game is written in Java 17 and built with Gradle. JUnit 5 is used for automa
 
 - [Project Overview](project-overview)
 - [Gameplay and Features](gameplay-and-features)
-- [Installation, Build, Run and Test](installation-build-run-and-test)
+- [Installation, Build, Run and Test](installation,-build,-run,-and-test)
 - [Software Architecture](architecture)
 - [Testing and Automatic Game Tester](testing-and-game-tester)
 - [Development History and Scope Changes](development-history-and-scope)
