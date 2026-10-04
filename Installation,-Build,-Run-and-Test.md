@@ -55,7 +55,7 @@ On macOS or Linux, build the distribution and start it directly:
 
 ```bash
 ./gradlew installDist
-./build/install/comp2120-wed10_a3_u7842952_u7922002_u7986490_u8001214/bin/comp2120-wed10_a3_u7842952_u7922002_u7986490_u8001214
+./build/install/Terminal_Based_Prison_Game/bin/Terminal_Based_Prison_Game
 ```
 
 On Windows, run this from Windows Terminal or PowerShell. It performs the same
