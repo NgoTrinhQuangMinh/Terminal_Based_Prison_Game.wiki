@@ -1,4 +1,4 @@
-# COMP2120 A3 - Prison Escape RPG
+# Prison Escape RPG
 
 This wiki records the current version of our text-based prison escape RPG. It covers the game, its main features, the current software structure, project planning, testing, and the steps required to build and run the project.
 
