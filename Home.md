@@ -14,7 +14,7 @@ The game is written in Java 17 and built with Gradle. JUnit 5 is used for automa
 - [Planning and Development Workflow](planning-and-workflow)
 - [Team Roles and Review](team-roles-and-review)
 - [Development History and Scope Changes](development-history-and-scope)
-- [Activity 3 - Project License](Activity-3---Project-Documentation)
+- [Project License](Activity-3---Project-Documentation)
 
 ## Project Introduction
 
@@ -30,7 +30,7 @@ The game is written in Java 17 and built with Gradle. JUnit 5 is used for automa
 | NPCs | Configurable health, attack, riddles, answers and rewards |
 | Progression | Obtain the exit key and reach the prison exit |
 | Automatic tester | Seven repeatable gameplay scenarios |
-| CI/CD | GitLab pipeline with build and test stages |
+| CI/CD | GitHub pipeline with build, test and package stages |
 | Packaging | Dockerfile and Compose file for running the game in a container |
 
 The game offers three difficulty choices, each with its own map and NPC configuration. The player can resolve an NPC through combat or a riddle, collect rewards, use items and escape after obtaining the exit key.
